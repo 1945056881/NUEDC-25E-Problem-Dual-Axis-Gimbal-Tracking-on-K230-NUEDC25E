@@ -1,3 +1,5 @@
+
+
 # K230 双轴云台 —— 环形靶标追踪/描圆
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -9,8 +11,10 @@
 
 > 本文件是实际比赛的最终烧录版本，代码原样保留、未作改动。
 
----
 
+
+
+https://github.com/user-attachments/assets/ba5f01fa-7d94-44bc-95aa-963e9c152595
 ## 演示视频
 
 <video src="docs/demo.mp4" controls width="640"></video>
